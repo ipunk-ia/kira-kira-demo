@@ -1,0 +1,8 @@
+{
+  "name": "Kirakira Resto & Cafe",
+  "description": "Tempat WFC, kumpul keluarga, dan playground anak di tengah kota Semarang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

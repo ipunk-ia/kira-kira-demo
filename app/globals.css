@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage: #7A9E7E;
+  --color-sage-dark: #6B8C6B;
+  --color-sage-light: #DCE8DD;
+  --color-cream: #F5F0E8;
+  --color-surface: #FAFAF7;
+  --color-gold: #C9A84C;
+  --color-taupe: #8C7355;
+  --color-ink: #1A1A1A;
+
+  --font-sans: var(--font-jakarta), sans-serif;
+  --font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --shadow-ambient: 0 10px 40px -10px rgba(140, 115, 85, 0.12);
+  --shadow-ambient-focus: 0 20px 50px -10px rgba(140, 115, 85, 0.22);
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+/* Fluid Blob Shapes for Hero */
+.blob-shape {
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  animation: morph 8s ease-in-out infinite;
+}
+
+@keyframes morph {
+  0%, 100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
+  67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
+}
+
+/* Beautiful Abstract Soft Gradient Image Placeholders */
+.img-placeholder-1 {
+  background: linear-gradient(135deg, rgba(245,240,232,1) 0%, rgba(122,158,126,0.3) 100%);
+}
+.img-placeholder-2 {
+  background: radial-gradient(circle at top left, rgba(201,168,76,0.2) 0%, rgba(245,240,232,1) 70%);
+}
+.img-placeholder-sage {
+  background: linear-gradient(45deg, rgba(107,140,107,0.4) 0%, rgba(122,158,126,0.1) 100%);
+}
+.img-placeholder-taupe {
+  background: linear-gradient(to bottom right, rgba(140,115,85,0.2) 0%, rgba(250,250,247,1) 100%);
+}
+.img-placeholder-food {
+  background: radial-gradient(circle at center, rgba(140,115,85,0.15) 0%, rgba(245,240,232,1) 100%);
+}
+.img-placeholder-meeting {
+  background: linear-gradient(120deg, rgba(250,250,247,1) 0%, rgba(140,115,85,0.15) 100%);
+}
+.img-placeholder-playground {
+  background: radial-gradient(circle at bottom, rgba(220,232,221,1) 0%, rgba(107,140,107,1) 100%);
+}
